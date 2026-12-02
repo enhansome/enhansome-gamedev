@@ -71,7 +71,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T04:55:47.746Z",
+    "last_updated": "2026-12-02T12:36:55.595Z",
     "original_repository_info": {
       "archived": false,
       "description": "A collection of free software and free culture resources for making amazing games. (mirror)",
@@ -83,7 +83,7 @@
       "open_issues": 53,
       "owner": "Calinou",
       "repo": "awesome-gamedev",
-      "stars": 3241,
+      "stars": 3244,
       "topics": [
         "awesome",
         "awesome-list",
